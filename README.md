@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi, I'm Prashant Kumar
 
-<!--
-**prashantkumar9797/prashantkumar9797** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BTech Student at MNNIT Allahabad
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BTech student at **Motilal Nehru National Institute of Technology (MNNIT), Allahabad**, passionate about programming, technology, and problem-solving.
+
+I'm currently exploring different areas of Computer Science and building my technical skills.
+
+---
+
+### 🚀 Currently Learning
+
+- 📚 Data Structures & Algorithms (DSA)
+- 🌐 Web Development
+- 🤖 Artificial Intelligence & Machine Learning
+
+### 💻 Technical Interests
+
+- Programming & Problem Solving
+- Frontend Web Development
+- Artificial Intelligence
+- Machine Learning
+
+### 🎯 2027 Goals
+
+- Strengthen my DSA fundamentals.
+- Build responsive and interactive websites.
+- Learn AI & Machine Learning.
+- Build real-world projects.
+- Explore Open Source Contributions.
+
+### 📊 My GitHub Journey
+
+- 🌱 Learning something new every day.
+- 🔭 Working on improving my programming skills.
+- 🚀 Building projects and growing as a developer.
+
+---
+
+### 🤝 Let's Connect
+
+- GitHub: [@prashantkumar9797](https://github.com/prashantkumar9797)
+
+---
+
+⭐ **"Consistency is the key to growth."**

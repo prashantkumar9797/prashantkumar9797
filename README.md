@@ -1,131 +1,97 @@
+
+<div align="center">
+
 # 👋 Hi, I'm Prashant Kumar
 
 ### 🎓 BTech Student at MNNIT Allahabad
 
-💻 Aspiring Software Developer | Tech Enthusiast
+**Aspiring Software Developer | Problem Solver | Tech Enthusiast**
 
-I'm a BTech student at **Motilal Nehru National Institute of Technology (MNNIT), Allahabad**, passionate about programming, technology, and problem-solving.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/prashantkumar9797)
 
-I'm currently exploring different areas of Computer Science and building my technical skills.
-
----
-
-### 🚀 Currently Learning
-
-- 📚 Data Structures & Algorithms (DSA)
-- 🌐 Web Development
-- 🤖 Artificial Intelligence & Machine Learning
-
-### 💻 Technical Interests
-
-- Programming & Problem Solving
-- Frontend Web Development
-- Artificial Intelligence
-- Machine Learning
-
-### 🎯 2027 Goals
-
-- Strengthen my DSA fundamentals.
-- Build responsive and interactive websites.
-- Learn AI & Machine Learning.
-- Build real-world projects.
-- Explore Open Source Contributions.
-
-### 📊 My GitHub Journey
-
-- 🌱 Learning something new every day.
-- 🔭 Working on improving my programming skills.
-- 🚀 Building projects and growing as a developer.
+</div>
 
 ---
 
-### 🤝 Let's Connect
+## 👨‍💻 About Me
 
-- GitHub: [@prashantkumar9797](https://github.com/prashantkumar9797)
+Hello! I'm **Prashant Kumar**, a BTech student at **Motilal Nehru National Institute of Technology (MNNIT), Allahabad**.
 
----
+I'm passionate about programming, software development and emerging technologies.
 
-⭐ **"Consistency is the key to growth."**
-
-
-# 👋 Hi, I'm Prashant Kumar
-
-### 🎓 BTech Student | MNNIT Allahabad
-
-💻 Aspiring Software Developer | Tech Enthusiast 🚀
-
-I'm a BTech student at **Motilal Nehru National Institute of Technology (MNNIT), Allahabad**.
-
-I'm passionate about programming, technology, and problem-solving. Currently, I'm exploring Computer Science and building my technical skills.
+- 🎓 Currently pursuing BTech at MNNIT Allahabad.
+- 💻 Interested in Software Development.
+- 🌱 Learning DSA, Web Development and AI/ML.
+- 🚀 Focused on building practical projects.
+- 🎯 Goal: Become a skilled Software Engineer.
 
 ---
 
-## 🚀 Currently Learning
+## 🛠️ Tech Stack
 
-- 📚 Data Structures & Algorithms (DSA)
-- 🌐 Web Development
-- 🤖 Artificial Intelligence & Machine Learning
-
----
-
-## 💻 Tech Stack & Tools
+**Languages & Technologies I Work With**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,html,css,js,python,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,html,css,js,python&theme=dark" />
 </p>
+
+**Tools**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms (DSA)
+- Frontend Web Development
+- JavaScript & Modern Web Technologies
+- Artificial Intelligence
+- Machine Learning
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=prashantkumar9797&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=prashantkumar9797&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="90%" src="https://github-stats-extended.vercel.app/api?username=prashantkumar9797&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="90%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=prashantkumar9797&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 🔥 My Coding Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prashantkumar9797&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
-
----
-
-## 🎯 My 2027 Goals
+## 🎯 My Goals
 
 - Master Data Structures & Algorithms.
-- Build responsive websites.
-- Learn JavaScript deeply.
-- Explore AI & Machine Learning.
-- Build real-world projects.
+- Build responsive and interactive websites.
+- Improve programming and problem-solving skills.
+- Explore AI and Machine Learning.
+- Develop real-world projects.
 - Contribute to Open Source.
-
----
-
-## 🌱 My Journey
-
-- 📖 Learning new technologies.
-- 💡 Improving problem-solving skills.
-- 🛠️ Building practical projects.
-- 🚀 Growing as a Software Developer.
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/prashantkumar9797">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Prashant_Kumar-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 ---
 
-<p align="center">
-  ⭐ <b>"Consistency is the key to growth."</b> ⭐
-</p>
+<div align="center">
 
+### ⭐ "Consistency is the key to growth."
 
- 
+**Thanks for visiting my profile! 🚀**
+
+</div>
